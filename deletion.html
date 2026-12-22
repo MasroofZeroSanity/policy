@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permintaan Penghapusan Data | ORDAL</title>
+<meta name="robots" content="index,follow">
+<style>
+  :root { color-scheme: light dark; --fg:#14161c; --muted:#4b5262; --bg:#ffffff; --card:#f4f6fa; --line:#d9deea; --accent:#0b74f0; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8ecf5; --muted:#a3acc0; --bg:#0d111a; --card:#151b28; --line:#27304a; --accent:#5aa8ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; }
+  p, li { color:var(--fg); }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:16px 0; }
+  ul, ol { padding-left:1.3rem; }
+  li { margin:4px 0; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0 8px; }
+  mark { background:#ffe27a; color:#14161c; padding:0 4px; border-radius:4px; }
+  .lang { font-size:.85rem; color:var(--muted); margin-bottom:16px; }
+</style>
+</head>
+<body>
+<main>
+
+<p class="lang"><a href="#en">English version below</a></p>
+
+<h1>Permintaan Penghapusan Data</h1>
+<p class="sub">Aplikasi ORDAL (com.rizkialtino.timehubapp)</p>
+
+<p>ORDAL adalah aplikasi absensi dan kerja internal untuk karyawan. Akun dibuat oleh admin perusahaan, bukan oleh pengguna sendiri. Karena itu, permintaan penghapusan akun dan data diproses lewat HR atau admin perusahaan Anda.</p>
+
+<h2>Cara meminta penghapusan</h2>
+<ol>
+  <li>Kirim email ke <mark>[EMAIL HR / ADMIN]</mark> dengan subjek <strong>Permintaan Penghapusan Data ORDAL</strong>.</li>
+  <li>Tuliskan nama lengkap, nomor karyawan, dan alamat email akun ORDAL Anda. Dari situ kami mencocokkan permintaan dengan akun Anda.</li>
+  <li>Sebutkan apakah Anda meminta <strong>seluruh akun dan datanya</strong> dihapus, atau hanya <strong>sebagian data</strong> (misalnya foto profil, riwayat lokasi, atau klaim reimbursement tertentu).</li>
+  <li>Kami memverifikasi identitas Anda dan memproses permintaan dalam <mark>[N]</mark> hari kerja, lalu mengirim konfirmasi ke email Anda.</li>
+</ol>
+
+<h2>Data yang disimpan ORDAL</h2>
+<div class="card">
+  <ul>
+    <li>Data akun: nama, email, username, nomor karyawan, nomor telepon, tanggal lahir (opsional), jabatan dan level.</li>
+    <li>Absensi: waktu check-in dan check-out, koordinat lokasi, pengecekan kehadiran per jam, serta ringkasan pekerjaan.</li>
+    <li>Foto profil dan dokumen reimbursement (foto atau PDF invoice) beserta datanya: vendor, jumlah, tanggal, status.</li>
+    <li>Pengajuan cuti, termasuk jenis cuti dan alasan.</li>
+    <li>Google Calendar, jika Anda menghubungkannya: waktu dan detail acara yang disinkronkan. Token akses disimpan terenkripsi.</li>
+    <li>Pengenal perangkat: token notifikasi push dan token perangkat tepercaya.</li>
+  </ul>
+</div>
+
+<h2>Yang bisa Anda lakukan sendiri di aplikasi</h2>
+<ul>
+  <li>Memutuskan hubungan Google Calendar dan tautan akun Google atau GitHub dari menu Profil.</li>
+  <li>Keluar (logout), yang menghapus token notifikasi push perangkat tersebut.</li>
+</ul>
+
+<h2>Yang terjadi setelah data dihapus</h2>
+<p>Data yang dihapus tidak dapat dipulihkan. Sebagian catatan mungkin tetap harus disimpan jika diwajibkan oleh hukum atau pembukuan perusahaan. Dalam hal itu kami memberi tahu data mana yang dipertahankan dan alasannya.</p>
+
+<hr id="en">
+
+<h1>Data Deletion Request</h1>
+<p class="sub">ORDAL app (com.rizkialtino.timehubapp)</p>
+
+<p>ORDAL is an internal attendance and work app for employees. Accounts are created by the company admin, not by users themselves. Requests to delete an account and its data are therefore handled by your company's HR or admin.</p>
+
+<h2>How to request deletion</h2>
+<ol>
+  <li>Email <mark>[EMAIL HR / ADMIN]</mark> with the subject <strong>ORDAL Data Deletion Request</strong>.</li>
+  <li>Include your full name, employee number and the email address of your ORDAL account, so we can match the request to your account.</li>
+  <li>Say whether you want your <strong>entire account and its data</strong> deleted, or only <strong>some data</strong> (for example your profile photo, location history, or specific reimbursement claims).</li>
+  <li>We verify your identity and process the request within <mark>[N]</mark> business days, then confirm by email.</li>
+</ol>
+
+<h2>Data ORDAL stores</h2>
+<div class="card">
+  <ul>
+    <li>Account data: name, email, username, employee number, phone number, date of birth (optional), job position and level.</li>
+    <li>Attendance: check-in and check-out times, location coordinates, hourly presence checks, and work summaries.</li>
+    <li>Profile photo and reimbursement documents (invoice photos or PDFs) with their details: vendor, amount, date, status.</li>
+    <li>Leave requests, including leave type and reason.</li>
+    <li>Google Calendar, if you connect it: synced event times and details. The access token is stored encrypted.</li>
+    <li>Device identifiers: push notification token and trusted-device token.</li>
+  </ul>
+</div>
+
+<h2>What you can do yourself in the app</h2>
+<ul>
+  <li>Disconnect Google Calendar and unlink your Google or GitHub account from the Profile menu.</li>
+  <li>Log out, which removes that device's push notification token.</li>
+</ul>
+
+<h2>After deletion</h2>
+<p>Deleted data cannot be recovered. Some records may have to be kept where the law or company accounting requires it. In that case we tell you which data is kept and why.</p>
+
+</main>
+</body>
+</html>
